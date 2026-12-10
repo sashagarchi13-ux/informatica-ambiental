@@ -50,4 +50,4 @@ La tecnología facilita nuestra vida, pero también tiene consecuencias medioamb
 
 ---
 
-Proyecto educativo realizado en 2026.
+
