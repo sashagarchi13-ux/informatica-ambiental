@@ -48,6 +48,4 @@ La tecnología facilita nuestra vida, pero también tiene consecuencias medioamb
 
 **La innovación tecnológica y la protección del planeta deben avanzar juntas.**
 
----
 
-Proyecto educativo realizado en 2026.
